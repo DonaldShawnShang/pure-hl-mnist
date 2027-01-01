@@ -1,0 +1,777 @@
+{
+  "selected_round": "r3",
+  "selected_candidate": "rounds/r3_halfwave_oriented_hw96.py",
+  "final_snippet": "weng_pure_hl_snippet.py",
+  "selected_tiers": {
+    "full_fogfixed": {
+      "round_id": "r5",
+      "candidate_file": "rounds/r5_full_fogfixed_hw96.py",
+      "snippet": "weng_full_fogfixed_snippet.py"
+    },
+    "compact": {
+      "round_id": "r6d",
+      "candidate_file": "rounds/r6d_compact_damped_hw54_540p.py",
+      "snippet": "weng_compact_580b_snippet.py"
+    },
+    "ultracompact": {
+      "round_id": "r8",
+      "candidate_file": "rounds/r8_ultracompact_spectral_300b.py",
+      "snippet": "weng_ultracompact_300b_snippet.py"
+    }
+  },
+  "independent_holdout_4k": {
+    "split": "x_train[56000:60000]",
+    "n_samples": 4000,
+    "jitter_seed": 505,
+    "ood_seed": 606,
+    "rows": [
+      {
+        "name": "Cranmer_154B",
+        "code_bytes": 97,
+        "weight_bytes": 57,
+        "total_bytes": 154,
+        "expanded_params": 570,
+        "jitter_seed505": {
+          "clean": 0.9575,
+          "shift": 0.731,
+          "deform": 0.89975,
+          "impulse": 0.67325,
+          "combo": 0.58375,
+          "mean": 0.76905
+        },
+        "ood_seed606": {
+          "translate_extreme": 0.52475,
+          "scale_shear": 0.91675,
+          "shot_noise": 0.93425,
+          "spatter_blobs": 0.94475,
+          "stripe_occlusion": 0.837,
+          "fog_contrast": 0.91425,
+          "mean": 0.8452916666666667
+        }
+      },
+      {
+        "name": "Hybrid_ST56_580B",
+        "code_bytes": 300,
+        "weight_bytes": 280,
+        "total_bytes": 580,
+        "expanded_params": 560,
+        "jitter_seed505": {
+          "clean": 0.97,
+          "shift": 0.96875,
+          "deform": 0.94275,
+          "impulse": 0.95075,
+          "combo": 0.94525,
+          "mean": 0.9555
+        },
+        "ood_seed606": {
+          "translate_extreme": 0.9655,
+          "scale_shear": 0.94175,
+          "shot_noise": 0.9605,
+          "spatter_blobs": 0.96125,
+          "stripe_occlusion": 0.8905,
+          "fog_contrast": 0.957,
+          "mean": 0.9460833333333333
+        }
+      },
+      {
+        "name": "ZeroGD_ST56_580B",
+        "code_bytes": 300,
+        "weight_bytes": 280,
+        "total_bytes": 580,
+        "expanded_params": 560,
+        "jitter_seed505": {
+          "clean": 0.95525,
+          "shift": 0.95325,
+          "deform": 0.925,
+          "impulse": 0.92275,
+          "combo": 0.91925,
+          "mean": 0.9351
+        },
+        "ood_seed606": {
+          "translate_extreme": 0.952,
+          "scale_shear": 0.9175,
+          "shot_noise": 0.93875,
+          "spatter_blobs": 0.945,
+          "stripe_occlusion": 0.857,
+          "fog_contrast": 0.934,
+          "mean": 0.9240416666666667
+        }
+      },
+      {
+        "name": "WengPureHL_Final",
+        "code_bytes": 509,
+        "weight_bytes": 480,
+        "total_bytes": 989,
+        "expanded_params": 960,
+        "jitter_seed505": {
+          "clean": 0.97675,
+          "shift": 0.978,
+          "deform": 0.96425,
+          "impulse": 0.96475,
+          "combo": 0.964,
+          "mean": 0.9695499999999999
+        },
+        "ood_seed606": {
+          "translate_extreme": 0.97625,
+          "scale_shear": 0.974,
+          "shot_noise": 0.97125,
+          "spatter_blobs": 0.961,
+          "stripe_occlusion": 0.90025,
+          "fog_contrast": 0.715,
+          "mean": 0.9162916666666666
+        }
+      },
+      {
+        "name": "WengFull_FogFixed_999B",
+        "code_bytes": 519,
+        "weight_bytes": 480,
+        "total_bytes": 999,
+        "expanded_params": 960,
+        "jitter_seed505": {
+          "clean": 0.97625,
+          "shift": 0.977,
+          "deform": 0.9615,
+          "impulse": 0.96275,
+          "combo": 0.96225,
+          "mean": 0.9679500000000001
+        },
+        "ood_seed606": {
+          "translate_extreme": 0.9745,
+          "scale_shear": 0.9715,
+          "shot_noise": 0.969,
+          "spatter_blobs": 0.95525,
+          "stripe_occlusion": 0.8965,
+          "fog_contrast": 0.97625,
+          "mean": 0.9571666666666667
+        }
+      },
+      {
+        "name": "WengCompact_580B",
+        "code_bytes": 361,
+        "weight_bytes": 216,
+        "total_bytes": 577,
+        "expanded_params": 540,
+        "jitter_seed505": {
+          "clean": 0.97,
+          "shift": 0.97125,
+          "deform": 0.96,
+          "impulse": 0.955,
+          "combo": 0.9595,
+          "mean": 0.96315
+        },
+        "ood_seed606": {
+          "translate_extreme": 0.9615,
+          "scale_shear": 0.96,
+          "shot_noise": 0.96475,
+          "spatter_blobs": 0.954,
+          "stripe_occlusion": 0.88275,
+          "fog_contrast": 0.97,
+          "mean": 0.9488333333333333
+        }
+      },
+      {
+        "name": "WengUltraCompact_300B",
+        "code_bytes": 200,
+        "weight_bytes": 100,
+        "total_bytes": 300,
+        "expanded_params": 250,
+        "jitter_seed505": {
+          "clean": 0.9095,
+          "shift": 0.90975,
+          "deform": 0.8655,
+          "impulse": 0.83925,
+          "combo": 0.8295,
+          "mean": 0.8707
+        },
+        "ood_seed606": {
+          "translate_extreme": 0.90925,
+          "scale_shear": 0.86625,
+          "shot_noise": 0.88925,
+          "spatter_blobs": 0.8605,
+          "stripe_occlusion": 0.81925,
+          "fog_contrast": 0.9095,
+          "mean": 0.8756666666666666
+        }
+      }
+    ]
+  },
+  "canonical_seed202": [
+    {
+      "name": "Cranmer_154B",
+      "training": "PySR+Opt (Ext)",
+      "code_bytes": 97,
+      "weight_bytes": 57,
+      "total_bytes": 154,
+      "expanded_params": 570,
+      "metrics": {
+        "clean": 0.9511,
+        "shift": 0.7312,
+        "deform": 0.8869,
+        "impulse": 0.6671,
+        "combo": 0.5869,
+        "mean": 0.76464
+      }
+    },
+    {
+      "name": "PureHL_150B_Hybrid",
+      "training": "Simplex-STE (GD)",
+      "code_bytes": 125,
+      "weight_bytes": 25,
+      "total_bytes": 150,
+      "expanded_params": 250,
+      "metrics": {
+        "clean": 0.7276,
+        "shift": 0.7289,
+        "deform": 0.6891,
+        "impulse": 0.666,
+        "combo": 0.6684,
+        "mean": 0.696
+      }
+    },
+    {
+      "name": "Hybrid_ST56_580B",
+      "training": "Adam+STE (GD)",
+      "code_bytes": 300,
+      "weight_bytes": 280,
+      "total_bytes": 580,
+      "expanded_params": 560,
+      "metrics": {
+        "clean": 0.9642,
+        "shift": 0.9654,
+        "deform": 0.9375,
+        "impulse": 0.9432,
+        "combo": 0.9413,
+        "mean": 0.9503199999999999
+      }
+    },
+    {
+      "name": "ZeroGD_ST56_580B",
+      "training": "0-GD DLSR+01CS",
+      "code_bytes": 300,
+      "weight_bytes": 280,
+      "total_bytes": 580,
+      "expanded_params": 560,
+      "metrics": {
+        "clean": 0.9497,
+        "shift": 0.9493,
+        "deform": 0.9135,
+        "impulse": 0.9259,
+        "combo": 0.9186,
+        "mean": 0.9314
+      }
+    },
+    {
+      "name": "WengPureHL_1ShotRidge",
+      "training": "0-GD 1ShotRidge",
+      "code_bytes": 509,
+      "weight_bytes": 480,
+      "total_bytes": 989,
+      "expanded_params": 960,
+      "metrics": {
+        "clean": 0.9636,
+        "shift": 0.9654,
+        "deform": 0.9401,
+        "impulse": 0.9467,
+        "combo": 0.9428,
+        "mean": 0.9517200000000001
+      }
+    },
+    {
+      "name": "WengPureHL_Final",
+      "training": "0-GD DLSR+01CS",
+      "code_bytes": 509,
+      "weight_bytes": 480,
+      "total_bytes": 989,
+      "expanded_params": 960,
+      "metrics": {
+        "clean": 0.9747,
+        "shift": 0.9747,
+        "deform": 0.9556,
+        "impulse": 0.9608,
+        "combo": 0.9565,
+        "mean": 0.9644600000000001
+      }
+    },
+    {
+      "name": "WengFull_FogFixed_999B",
+      "training": "0-GD DLSR+2Opt",
+      "code_bytes": 519,
+      "weight_bytes": 480,
+      "total_bytes": 999,
+      "expanded_params": 960,
+      "metrics": {
+        "clean": 0.9752,
+        "shift": 0.9755,
+        "deform": 0.9542,
+        "impulse": 0.9595,
+        "combo": 0.9562,
+        "mean": 0.96412
+      }
+    },
+    {
+      "name": "WengCompact_580B",
+      "training": "0-GD DLSR+2Opt",
+      "code_bytes": 361,
+      "weight_bytes": 216,
+      "total_bytes": 577,
+      "expanded_params": 540,
+      "metrics": {
+        "clean": 0.965,
+        "shift": 0.9648,
+        "deform": 0.9505,
+        "impulse": 0.9462,
+        "combo": 0.9483,
+        "mean": 0.95496
+      }
+    },
+    {
+      "name": "WengUltraCompact_300B",
+      "training": "0-GD DLSR+2Opt",
+      "code_bytes": 200,
+      "weight_bytes": 100,
+      "total_bytes": 300,
+      "expanded_params": 250,
+      "metrics": {
+        "clean": 0.9016,
+        "shift": 0.9,
+        "deform": 0.8471,
+        "impulse": 0.8311,
+        "combo": 0.8066,
+        "mean": 0.8572799999999999
+      }
+    }
+  ],
+  "multi_seed_raw": {
+    "Cranmer_154B": {
+      "202": {
+        "clean": 0.9511,
+        "shift": 0.7312,
+        "deform": 0.8869,
+        "impulse": 0.6671,
+        "combo": 0.5869,
+        "mean": 0.76464
+      },
+      "303": {
+        "clean": 0.9511,
+        "shift": 0.7372,
+        "deform": 0.8883,
+        "impulse": 0.6648,
+        "combo": 0.5901,
+        "mean": 0.7663
+      },
+      "404": {
+        "clean": 0.9511,
+        "shift": 0.7319,
+        "deform": 0.89,
+        "impulse": 0.6704,
+        "combo": 0.5854,
+        "mean": 0.76576
+      }
+    },
+    "Hybrid_ST56_580B": {
+      "202": {
+        "clean": 0.9642,
+        "shift": 0.9654,
+        "deform": 0.9375,
+        "impulse": 0.9432,
+        "combo": 0.9413,
+        "mean": 0.9503199999999999
+      },
+      "303": {
+        "clean": 0.9642,
+        "shift": 0.9656,
+        "deform": 0.9401,
+        "impulse": 0.942,
+        "combo": 0.9372,
+        "mean": 0.9498200000000001
+      },
+      "404": {
+        "clean": 0.9642,
+        "shift": 0.9651,
+        "deform": 0.9408,
+        "impulse": 0.9445,
+        "combo": 0.9393,
+        "mean": 0.95078
+      }
+    },
+    "WengPureHL_1ShotRidge": {
+      "202": {
+        "clean": 0.9636,
+        "shift": 0.9654,
+        "deform": 0.9401,
+        "impulse": 0.9467,
+        "combo": 0.9428,
+        "mean": 0.9517200000000001
+      },
+      "303": {
+        "clean": 0.9636,
+        "shift": 0.9644,
+        "deform": 0.9422,
+        "impulse": 0.9432,
+        "combo": 0.9409,
+        "mean": 0.9508599999999999
+      },
+      "404": {
+        "clean": 0.9636,
+        "shift": 0.9641,
+        "deform": 0.9387,
+        "impulse": 0.9467,
+        "combo": 0.9422,
+        "mean": 0.95106
+      }
+    },
+    "WengPureHL_Final": {
+      "202": {
+        "clean": 0.9747,
+        "shift": 0.9747,
+        "deform": 0.9556,
+        "impulse": 0.9608,
+        "combo": 0.9565,
+        "mean": 0.9644600000000001
+      },
+      "303": {
+        "clean": 0.9747,
+        "shift": 0.9742,
+        "deform": 0.9582,
+        "impulse": 0.9599,
+        "combo": 0.9558,
+        "mean": 0.96456
+      },
+      "404": {
+        "clean": 0.9747,
+        "shift": 0.9743,
+        "deform": 0.9561,
+        "impulse": 0.9582,
+        "combo": 0.9578,
+        "mean": 0.9642200000000001
+      }
+    },
+    "WengFull_FogFixed_999B": {
+      "202": {
+        "clean": 0.9752,
+        "shift": 0.9755,
+        "deform": 0.9542,
+        "impulse": 0.9595,
+        "combo": 0.9562,
+        "mean": 0.96412
+      },
+      "303": {
+        "clean": 0.9752,
+        "shift": 0.9756,
+        "deform": 0.9593,
+        "impulse": 0.9596,
+        "combo": 0.9559,
+        "mean": 0.96512
+      },
+      "404": {
+        "clean": 0.9752,
+        "shift": 0.9757,
+        "deform": 0.9566,
+        "impulse": 0.9562,
+        "combo": 0.9573,
+        "mean": 0.9642
+      }
+    },
+    "WengCompact_580B": {
+      "202": {
+        "clean": 0.965,
+        "shift": 0.9648,
+        "deform": 0.9505,
+        "impulse": 0.9462,
+        "combo": 0.9483,
+        "mean": 0.95496
+      },
+      "303": {
+        "clean": 0.965,
+        "shift": 0.9645,
+        "deform": 0.9519,
+        "impulse": 0.9504,
+        "combo": 0.9483,
+        "mean": 0.95602
+      },
+      "404": {
+        "clean": 0.965,
+        "shift": 0.9654,
+        "deform": 0.952,
+        "impulse": 0.9493,
+        "combo": 0.9485,
+        "mean": 0.95604
+      }
+    },
+    "WengUltraCompact_300B": {
+      "202": {
+        "clean": 0.9016,
+        "shift": 0.9,
+        "deform": 0.8471,
+        "impulse": 0.8311,
+        "combo": 0.8066,
+        "mean": 0.8572799999999999
+      },
+      "303": {
+        "clean": 0.9016,
+        "shift": 0.8987,
+        "deform": 0.8518,
+        "impulse": 0.8276,
+        "combo": 0.811,
+        "mean": 0.85814
+      },
+      "404": {
+        "clean": 0.9016,
+        "shift": 0.8995,
+        "deform": 0.8474,
+        "impulse": 0.8255,
+        "combo": 0.8139,
+        "mean": 0.8575799999999999
+      }
+    }
+  },
+  "multi_seed_summary": {
+    "Cranmer_154B": {
+      "clean": {
+        "mean": 0.9511,
+        "std": 0.0
+      },
+      "shift": {
+        "mean": 0.7334333333333333,
+        "std": 0.002678722747048588
+      },
+      "deform": {
+        "mean": 0.8884,
+        "std": 0.0012675435561221005
+      },
+      "impulse": {
+        "mean": 0.6674333333333333,
+        "std": 0.002298308556791777
+      },
+      "combo": {
+        "mean": 0.5874666666666667,
+        "std": 0.00196015872373186
+      },
+      "mean": {
+        "mean": 0.7655666666666666,
+        "std": 0.0006913432979031143
+      }
+    },
+    "Hybrid_ST56_580B": {
+      "clean": {
+        "mean": 0.9642,
+        "std": 0.0
+      },
+      "shift": {
+        "mean": 0.9653666666666667,
+        "std": 0.00020548046676565794
+      },
+      "deform": {
+        "mean": 0.9394666666666667,
+        "std": 0.0014197026292697877
+      },
+      "impulse": {
+        "mean": 0.9432333333333333,
+        "std": 0.001020892855407593
+      },
+      "combo": {
+        "mean": 0.9392666666666667,
+        "std": 0.001673983937265293
+      },
+      "mean": {
+        "mean": 0.9503066666666666,
+        "std": 0.0003920317447463152
+      }
+    },
+    "WengPureHL_1ShotRidge": {
+      "clean": {
+        "mean": 0.9636,
+        "std": 0.0
+      },
+      "shift": {
+        "mean": 0.9646333333333335,
+        "std": 0.0005557777333511276
+      },
+      "deform": {
+        "mean": 0.9403333333333334,
+        "std": 0.0014383632673594497
+      },
+      "impulse": {
+        "mean": 0.9455333333333332,
+        "std": 0.0016499158227685864
+      },
+      "combo": {
+        "mean": 0.9419666666666666,
+        "std": 0.0007930251502247002
+      },
+      "mean": {
+        "mean": 0.9512133333333334,
+        "std": 0.00036745370078729463
+      }
+    },
+    "WengPureHL_Final": {
+      "clean": {
+        "mean": 0.9747,
+        "std": 0.0
+      },
+      "shift": {
+        "mean": 0.9744,
+        "std": 0.00021602468994693914
+      },
+      "deform": {
+        "mean": 0.9566333333333334,
+        "std": 0.0011264496832477503
+      },
+      "impulse": {
+        "mean": 0.9596333333333334,
+        "std": 0.0010780641085863859
+      },
+      "combo": {
+        "mean": 0.9567,
+        "std": 0.0008286535263104016
+      },
+      "mean": {
+        "mean": 0.9644133333333333,
+        "std": 0.00014267289706018427
+      }
+    },
+    "WengFull_FogFixed_999B": {
+      "clean": {
+        "mean": 0.9752,
+        "std": 0.0
+      },
+      "shift": {
+        "mean": 0.9756,
+        "std": 8.164965809276361e-05
+      },
+      "deform": {
+        "mean": 0.9567,
+        "std": 0.002083266665599964
+      },
+      "impulse": {
+        "mean": 0.9584333333333334,
+        "std": 0.001579732748143021
+      },
+      "combo": {
+        "mean": 0.9564666666666667,
+        "std": 0.0006018490028422795
+      },
+      "mean": {
+        "mean": 0.96448,
+        "std": 0.00045372532072463493
+      }
+    },
+    "WengCompact_580B": {
+      "clean": {
+        "mean": 0.965,
+        "std": 0.0
+      },
+      "shift": {
+        "mean": 0.9649000000000001,
+        "std": 0.0003741657386774024
+      },
+      "deform": {
+        "mean": 0.9514666666666667,
+        "std": 0.0006847546194724481
+      },
+      "impulse": {
+        "mean": 0.9486333333333334,
+        "std": 0.0017782638224465449
+      },
+      "combo": {
+        "mean": 0.9483666666666667,
+        "std": 9.428090415819596e-05
+      },
+      "mean": {
+        "mean": 0.9556733333333334,
+        "std": 0.0005044689176637843
+      }
+    },
+    "WengUltraCompact_300B": {
+      "clean": {
+        "mean": 0.9015999999999998,
+        "std": 1.1102230246251565e-16
+      },
+      "shift": {
+        "mean": 0.8994,
+        "std": 0.0005354126134736162
+      },
+      "deform": {
+        "mean": 0.8487666666666667,
+        "std": 0.002148384405909604
+      },
+      "impulse": {
+        "mean": 0.8280666666666666,
+        "std": 0.0023098821518760288
+      },
+      "combo": {
+        "mean": 0.8104999999999999,
+        "std": 0.0030011109054259607
+      },
+      "mean": {
+        "mean": 0.8576666666666667,
+        "std": 0.00035640177079000366
+      }
+    }
+  },
+  "ood_mnistc_seed909": {
+    "Cranmer_154B": {
+      "translate_extreme": 0.5249,
+      "scale_shear": 0.9106,
+      "shot_noise": 0.9277,
+      "spatter_blobs": 0.9368,
+      "stripe_occlusion": 0.8152,
+      "fog_contrast": 0.9094,
+      "mean": 0.8374333333333333
+    },
+    "Hybrid_ST56_580B": {
+      "translate_extreme": 0.9637,
+      "scale_shear": 0.9385,
+      "shot_noise": 0.9579,
+      "spatter_blobs": 0.9538,
+      "stripe_occlusion": 0.8779,
+      "fog_contrast": 0.9502,
+      "mean": 0.9403333333333334
+    },
+    "WengPureHL_1ShotRidge": {
+      "translate_extreme": 0.9609,
+      "scale_shear": 0.9536,
+      "shot_noise": 0.9548,
+      "spatter_blobs": 0.9389,
+      "stripe_occlusion": 0.8759,
+      "fog_contrast": 0.6796,
+      "mean": 0.8939499999999999
+    },
+    "WengPureHL_Final": {
+      "translate_extreme": 0.973,
+      "scale_shear": 0.9682,
+      "shot_noise": 0.9665,
+      "spatter_blobs": 0.9545,
+      "stripe_occlusion": 0.8889,
+      "fog_contrast": 0.71,
+      "mean": 0.9101833333333333
+    },
+    "WengFull_FogFixed_999B": {
+      "translate_extreme": 0.9735,
+      "scale_shear": 0.9685,
+      "shot_noise": 0.9646,
+      "spatter_blobs": 0.9523,
+      "stripe_occlusion": 0.8875,
+      "fog_contrast": 0.9752,
+      "mean": 0.9536000000000001
+    },
+    "WengCompact_580B": {
+      "translate_extreme": 0.9587,
+      "scale_shear": 0.9592,
+      "shot_noise": 0.96,
+      "spatter_blobs": 0.9464,
+      "stripe_occlusion": 0.8684,
+      "fog_contrast": 0.965,
+      "mean": 0.9429500000000001
+    },
+    "WengUltraCompact_300B": {
+      "translate_extreme": 0.8957,
+      "scale_shear": 0.8583,
+      "shot_noise": 0.8817,
+      "spatter_blobs": 0.85,
+      "stripe_occlusion": 0.8086,
+      "fog_contrast": 0.9016,
+      "mean": 0.8659833333333333
+    }
+  }
+}
